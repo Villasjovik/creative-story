@@ -1135,31 +1135,19 @@ position:relative;overflow:hidden;transition:color .35s}
 <section id="sec-spar">
   <div class="sp-orb sp-orb-1" aria-hidden="true"></div>
   <div class="sp-inner">
-    <p class="sec-lbl rv">Fyra spår</p>
-    <h2 class="sec-h2 rv">Fyra sätt att visa <em>ert sortiment</em> i Villa&nbsp;Sjöviks vardag.</h2>
+    <p class="sec-lbl rv">Upplägget</p>
+    <h2 class="sec-h2 rv">Ett tydligt upplägg &mdash; <em>hela vägen</em> från symaskin till färdig doftpåse.</h2>
     <div class="sp-grid sp-grid-3plus1">
 
-      <div class="sp-c rv d1">
-        <p class="sp-eyebrow">Spår 01</p>
-        <h3>Verktygen i vardagen</h3>
-        <p class="sp-sub">"Där skapandet får plats"</p>
-        <p class="sp-body">Symaskinen, trådrullarna och tillbehören i en ombonad pysselvrå &mdash; och den färdiga doftpåsen i linneskåpet. Hela Creative Storys sortiment som en självklar del av det handgjorda, mysiga hemmet.</p>
-        <span class="sp-tag">Symaskin &middot; Tillbehör &middot; Hem</span>
-      </div>
-
-      <div class="sp-c rv d2">
-        <p class="sp-eyebrow">Spår 02</p>
-        <h3>Sömnaden i närbild</h3>
-        <p class="sp-sub">"Detaljerna som gör det"</p>
-        <p class="sp-body">Nålen genom linnetyget, trådrullen som löper, pressarfoten och overlockens kant &mdash; och de torkade blommorna som hälls i den färdiga påsen. Maskin, tråd, tillbehör och botanik på nära håll.</p>
-        <span class="sp-tag">Närbild &middot; Maskin &middot; Tillbehör</span>
-      </div>
-
-      <div class="sp-c rv d3">
-        <p class="sp-eyebrow">Spår 03</p>
-        <h3>Hela hantverksresan</h3>
-        <p class="sp-sub">"Från maskin till färdig doftpåse"</p>
-        <p class="sp-body">Hela vägen med Creative Storys sortiment &mdash; sy påsen på symaskinen, kanta med overlocken, plocka och torka blommorna, fyll och knyt. Symaskiner, overlock och tillbehör som gör det självgjorda möjligt, från start till mål.</p>
+      <div class="sp-c sp-wide rv d1">
+        <div class="sp-wide-grid">
+          <div>
+            <p class="sp-eyebrow">Konceptet</p>
+            <h3>Hela hantverksresan</h3>
+            <p class="sp-sub">"Från maskin till färdig doftpåse"</p>
+          </div>
+          <p class="sp-body">Ett genomarbetat inlägg som tar tittaren med hela vägen &mdash; sy påsen på symaskinen, kanta med overlocken, plocka och torka blommorna, fyll och knyt. Symaskiner, overlock och tillbehör som gör det självgjorda möjligt, från start till mål.</p>
+        </div>
         <span class="sp-tag">Symaskin &middot; Overlock &middot; Process</span>
       </div>
 
@@ -1168,11 +1156,11 @@ position:relative;overflow:hidden;transition:color .35s}
       <div class="sp-c sp-wide rv d4">
         <div class="sp-wide-grid">
           <div>
-            <p class="sp-eyebrow">Spår 04</p>
-            <h3>Ert upplägg</h3>
+            <p class="sp-eyebrow">Eller</p>
+            <h3>Ert eget upplägg</h3>
             <p class="sp-sub">"Format helt efter er"</p>
           </div>
-          <p class="sp-body">Spåren formas gärna helt efter er &mdash; utifrån er produkt-prioritering, en kampanjperiod eller en helt egen idé. Säg bara till vad som skulle lyfta er kommunikation just nu.</p>
+          <p class="sp-body">Upplägget formas gärna helt efter er &mdash; utifrån en annan produkt, en kampanjperiod eller en helt egen idé. Säg bara till vad som skulle lyfta er kommunikation just nu.</p>
         </div>
         <span class="sp-tag">Skräddarsytt &middot; Egen idé &middot; Kampanj</span>
       </div>
@@ -1224,8 +1212,8 @@ position:relative;overflow:hidden;transition:color .35s}
 
     <div class="price-grid">
 
-      <!-- Startpaket -->
-      <div class="pkg-col rv d1" data-pkg-col="start">
+      <!-- Startpaket (featured/recommended) -->
+      <div class="pkg-col featured rv d1" data-pkg-col="start">
         <div class="pkg-boost" role="group" aria-pressed="false" data-pkg="start">
           <button type="button" class="pkg-boost-head" aria-pressed="false" aria-controls="pkg-boost-body-start" aria-label="Aktivera Meta-räckvidd för Startpaket">
             <span class="pkg-boost-switch" aria-hidden="true"></span>
@@ -1251,7 +1239,8 @@ position:relative;overflow:hidden;transition:color .35s}
             </div>
           </div>
         </div>
-        <div class="price-box rv" data-pkg-box="start">
+        <div class="price-box featured rv" data-pkg-box="start">
+          <span class="price-ribbon">Rekommenderat</span>
           <h3 class="price-title">Startpaket</h3>
           <p class="price-sub">1 video &middot; 2 stories med CTA &middot; 10 miljöbilder</p>
           <p class="price-total-lbl">Pris</p>
@@ -1267,8 +1256,8 @@ position:relative;overflow:hidden;transition:color .35s}
         </div>
       </div>
 
-      <!-- Kampanjpaket (featured) -->
-      <div class="pkg-col featured rv d2" data-pkg-col="season">
+      <!-- Kampanjpaket -->
+      <div class="pkg-col rv d2" data-pkg-col="season">
         <div class="pkg-boost" role="group" aria-pressed="false" data-pkg="season">
           <button type="button" class="pkg-boost-head" aria-pressed="false" aria-controls="pkg-boost-body-season" aria-label="Aktivera Meta-räckvidd för Kampanjpaket">
             <span class="pkg-boost-switch" aria-hidden="true"></span>
@@ -1294,8 +1283,7 @@ position:relative;overflow:hidden;transition:color .35s}
             </div>
           </div>
         </div>
-        <div class="price-box featured rv" data-pkg-box="season">
-          <span class="price-ribbon">Rekommenderat &middot; MEST VÄRDE</span>
+        <div class="price-box rv" data-pkg-box="season">
           <h3 class="price-title">Kampanjpaket</h3>
           <p class="price-sub">3 videor &middot; 6 stories med CTA &middot; 30 miljöbilder</p>
           <p class="price-total-lbl">Pris</p>
